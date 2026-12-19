@@ -7,6 +7,9 @@ mod errors;
 mod events;
 mod types;
 
+#[cfg(test)]
+mod test;
+
 pub use errors::Error;
 pub use types::{DataKey, PriceObservation, StabilisationStatus};
 
