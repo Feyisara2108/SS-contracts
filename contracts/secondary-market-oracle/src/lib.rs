@@ -165,3 +165,6 @@ impl SecondaryMarketOracle {
         Ok((numerator / denominator).min(u32::MAX as i128) as u32)
     }
 }
+
+#[cfg(test)]
+mod test;
