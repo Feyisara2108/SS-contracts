@@ -117,3 +117,6 @@ impl TransferRestriction {
         Ok(())
     }
 }
+
+#[cfg(test)]
+mod test;
