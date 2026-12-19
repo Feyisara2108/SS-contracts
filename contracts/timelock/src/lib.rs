@@ -210,3 +210,6 @@ impl TimelockContract {
         }
     }
 }
+
+#[cfg(test)]
+mod test;

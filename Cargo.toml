@@ -67,6 +67,7 @@ members = [
     "contracts/rate-auction",
     "contracts/upgrade-registry",
     "contracts/auditor-attestation",
+    "contracts/timelock",
 ]
 
 [workspace.dependencies]
