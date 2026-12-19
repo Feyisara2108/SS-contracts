@@ -348,3 +348,6 @@ impl SecondaryMarket {
             .ok_or(Error::ListingNotFound)
     }
 }
+
+#[cfg(test)]
+mod benchmarks;

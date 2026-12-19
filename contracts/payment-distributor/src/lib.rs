@@ -1132,3 +1132,6 @@ mod integration_test;
 mod test;
 #[cfg(test)]
 mod test_fee_promotion;
+
+#[cfg(test)]
+mod benchmarks;

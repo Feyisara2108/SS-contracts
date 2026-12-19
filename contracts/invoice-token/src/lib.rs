@@ -1156,3 +1156,6 @@ mod sep41_compliance;
 mod test;
 #[cfg(test)]
 mod test_storage_ttl;
+
+#[cfg(test)]
+mod benchmarks;
