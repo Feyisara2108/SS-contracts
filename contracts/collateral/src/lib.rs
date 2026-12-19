@@ -24,10 +24,7 @@ pub use types::{CollateralState, CollateralStatus, Error};
 use soroban_sdk::{contract, contractimpl, token, Address, BytesN, Env};
 
 fn admin(env: &Env) -> Result<Address, Error> {
-    env.storage()
-        .instance()
-        .get(&StorageKey::Admin)
-        .ok_or(Error::NotInitialized)
+    ss_common::admin::get(env, &StorageKey::Admin).ok_or(Error::NotInitialized)
 }
 
 fn collateral(env: &Env, invoice_id: &BytesN<32>) -> Result<CollateralRecord, Error> {

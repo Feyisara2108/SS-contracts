@@ -37,13 +37,9 @@ const REQUIRED_STREAK_DAYS: u64 = 30;
 const DISCOUNT_BPS: u32 = 1_000;
 
 fn require_admin(env: &Env) -> Result<(), Error> {
-    let admin: Address = env
-        .storage()
-        .instance()
-        .get(&StorageKey::Admin)
-        .ok_or(Error::NotInitialized)?;
-    admin.require_auth();
-    Ok(())
+    ss_common::admin::require(env, &StorageKey::Admin)
+        .map(|_| ())
+        .map_err(|_| Error::NotInitialized)
 }
 
 #[contract]

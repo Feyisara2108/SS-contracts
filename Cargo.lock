@@ -409,6 +409,7 @@ name = "collateral"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -876,6 +877,7 @@ name = "fee-discount"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -970,6 +972,7 @@ name = "grace-interest"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -1247,6 +1250,7 @@ name = "invoice-settlement"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -1530,6 +1534,7 @@ name = "overcollateral-reward"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -2261,6 +2266,13 @@ checksum = "d91ed6c858b01f942cd56b37a94b3e0a1798290327d1236e4d9cf4eaca44d29d"
 dependencies = [
  "base64ct",
  "der",
+]
+
+[[package]]
+name = "ss-common"
+version = "0.1.0"
+dependencies = [
+ "soroban-sdk",
 ]
 
 [[package]]

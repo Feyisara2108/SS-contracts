@@ -17,10 +17,7 @@ use soroban_sdk::{contract, contractimpl, token, Address, BytesN, Env, Vec};
 const MAX_FEE_BPS: u32 = 10_000;
 
 fn admin(env: &Env) -> Result<Address, Error> {
-    env.storage()
-        .instance()
-        .get(&StorageKey::Admin)
-        .ok_or(Error::NotInitialized)
+    ss_common::admin::get(env, &StorageKey::Admin).ok_or(Error::NotInitialized)
 }
 
 fn invoice(env: &Env, invoice_id: &BytesN<32>) -> Result<SettlementInvoice, Error> {
