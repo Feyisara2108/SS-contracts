@@ -3440,3 +3440,12 @@ mod allocation_test {
         assert_eq!(pr_filled.get(1).unwrap().allocated, 500i128);
     }
 }
+
+// Standard contract metadata (see docs/contract_metadata.md). The values come
+// from Cargo metadata so they cannot drift from the package manifest.
+soroban_sdk::contractmeta!(key = "name", val = env!("CARGO_PKG_NAME"));
+soroban_sdk::contractmeta!(key = "version", val = env!("CARGO_PKG_VERSION"));
+soroban_sdk::contractmeta!(
+    key = "source",
+    val = "https://github.com/StellarState/SS-contracts"
+);
