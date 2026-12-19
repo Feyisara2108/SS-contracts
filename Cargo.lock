@@ -409,6 +409,7 @@ name = "collateral"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -876,6 +877,7 @@ name = "fee-discount"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -970,6 +972,7 @@ name = "grace-interest"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -1247,6 +1250,7 @@ name = "invoice-settlement"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -1530,6 +1534,7 @@ name = "overcollateral-reward"
 version = "0.1.0"
 dependencies = [
  "soroban-sdk",
+ "ss-common",
 ]
 
 [[package]]
@@ -2264,6 +2269,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "ss-common"
+version = "0.1.0"
+dependencies = [
+ "soroban-sdk",
+]
+
+[[package]]
 name = "stable_deref_trait"
 version = "1.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2437,6 +2449,13 @@ checksum = "7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85"
 dependencies = [
  "num-conv",
  "time-core",
+]
+
+[[package]]
+name = "timelock"
+version = "0.1.0"
+dependencies = [
+ "soroban-sdk",
 ]
 
 [[package]]

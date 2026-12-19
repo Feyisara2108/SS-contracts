@@ -10,6 +10,11 @@ permissions:
   contents: read
   pull-requests: write
 
+# A newer push to the same pull request cancels the superseded run.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 env:
   CARGO_TERM_COLOR: always
   WASM_MAX_BYTES: 262144
@@ -76,8 +81,17 @@ jobs:
       - name: Check code formatting
         run: cargo fmt --all -- --check
 
+      - name: Check generated error catalog is current
+        run: python3 scripts/gen_error_catalog.py --check
+
+      - name: Check generated event spec is current
+        run: python3 scripts/gen_events_spec.py --check
+
       - name: Run Clippy lints
         run: cargo clippy --all -- -D warnings
+
+      - name: Build workspace natively
+        run: cargo build --all
 
       - name: Run workspace unit and integration tests
         run: cargo test --all --verbose
